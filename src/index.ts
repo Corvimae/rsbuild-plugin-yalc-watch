@@ -1,5 +1,3 @@
-// based on https://github.com/qiudaoermu/YalcPushWatchPlugin/blob/master/index.js
-
 import { exec } from 'node:child_process';
 
 import type { RsbuildPlugin } from '@rsbuild/core';

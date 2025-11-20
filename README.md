@@ -2,6 +2,8 @@
 
 Rsbuild plugin that runs `yalc push` on compile when running in watch mode.
 
+Based on [this webpack plugin](https://github.com/qiudaoermu/YalcPushWatchPlugin).
+
 ## Usage
 
 Install:
